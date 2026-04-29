@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Shamsir | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom glow effects untuk Bento Box */
+        .glow-blue {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+            border: 1px solid rgba(59, 130, 246, 0.5);
+        }
+        .glow-purple {
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+            border: 1px solid rgba(168, 85, 247, 0.5);
+        }
+        body {
+            background-color: #050505; /* Tema gelap pekat macam rujukan */
+        }
+    </style>
+</head>
+<body class="text-white font-sans antialiased p-6 md:p-12 selection:bg-blue-500 selection:text-white">
+
+    <nav class="max-w-6xl mx-auto flex justify-between items-center mb-12">
+        <div class="text-2xl font-bold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">
+            SHAMSIR.
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm text-gray-400">
+            <a href="#" class="hover:text-white transition">Home</a>
+            <a href="#projects" class="hover:text-white transition">Projects</a>
+            <a href="#services" class="hover:text-white transition">Services</a>
+        </div>
+        <a href="#" class="bg-white text-black px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-gray-200 transition shadow-[0_0_15px_rgba(255,255,255,0.3)]">
+            Resume PDF
+        </a>
+    </nav>
+
+    <main class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="md:col-span-2 bg-[#111] border border-gray-800 rounded-3xl p-8 flex flex-col justify-center relative overflow-hidden transition hover:border-gray-600">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-purple-600 rounded-full mix-blend-multiply filter blur-[80px] opacity-30"></div>
+            
+            <h2 class="text-sm text-gray-400 mb-2 uppercase tracking-widest font-semibold">Hi, I'm</h2>
+            <h1 class="text-5xl md:text-6xl font-bold mb-4 leading-tight">Muhammad Shamsir</h1>
+            <p class="text-xl text-gray-400 mb-6 max-w-lg">
+                Undergraduate AI Student at UTM Kuala Lumpur. Integrator of Artificial Intelligence, IoT & Web Systems.
+            </p>
+            <div>
+                <a href="#projects" class="inline-flex items-center gap-2 border border-gray-600 px-6 py-3 rounded-full text-sm hover:bg-white hover:text-black transition">
+                    Lihat Projek Web
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-[#111] border border-gray-800 rounded-3xl p-8 flex flex-col justify-between transition hover:border-gray-600 relative overflow-hidden">
+             <div class="absolute bottom-0 left-0 w-32 h-32 bg-blue-600 rounded-full mix-blend-multiply filter blur-[60px] opacity-20"></div>
+            <div>
+                <div class="text-gray-500 text-xs uppercase tracking-widest mb-1">Discipline & Focus</div>
+                <div class="text-lg font-medium text-gray-200">Consistency is Key.</div>
+            </div>
+            <div class="mt-8 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-sm">🏃‍♂️</div>
+                    <div class="text-sm text-gray-300">Subang Jaya Half Marathon Finisher (2:17)</div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-sm">🥈</div>
+                    <div class="text-sm text-gray-300">National Silver Award MASCAR 2025</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="projects" class="md:col-span-3 mt-10 mb-2">
+            <h3 class="text-2xl font-bold text-gray-100 flex items-center gap-2">
+                <span class="w-2 h-8 bg-blue-500 rounded-full inline-block"></span>
+                Featured Work
+            </h3>
+        </div>
+
+        <div class="md:col-span-3 bg-[#111] rounded-3xl p-1 glow-blue transition duration-500 hover:scale-[1.01]">
+            <div class="bg-[#0a0a0a] rounded-[22px] h-full p-6 md:p-8 flex flex-col md:flex-row gap-8 items-center">
+                
+                <div class="w-full md:w-1/2 bg-gray-900 border border-gray-800 rounded-xl h-64 flex flex-col items-center justify-center text-gray-600 relative overflow-hidden">
+                    <div class="absolute inset-0 p-4 opacity-20 font-mono text-xs text-left pointer-events-none">
+                        <p>&lt;?php</p>
+                        <p class="ml-4">$query = "SELECT * FROM users";</p>
+                        <p class="ml-4">$result = mysqli_query($conn, $query);</p>
+                        <p>?&gt;</p>
+                    </div>
+                    <svg class="w-12 h-12 mb-3 text-blue-500 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    <span class="text-sm font-medium tracking-wide">[ Letak Gambar Screenshot Website Kat Sini ]</span>
+                </div>
+
+                <div class="w-full md:w-1/2 flex flex-col justify-center">
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="text-blue-400 text-xs font-bold uppercase tracking-widest bg-blue-400/10 px-3 py-1 rounded-full">Web Development</span>
+                    </div>
+                    
+                    <h4 class="text-3xl font-bold mb-3 text-gray-100">Sistem Pengurusan & Database</h4>
+                    <p class="text-gray-400 text-sm md:text-base mb-6 leading-relaxed">
+                        Sistem berasaskan web khusus yang dibangunkan untuk menyimpan, mengurus, dan menyusun data dengan cekap. Antara muka pengguna direka untuk memudahkan aliran kerja.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="border border-gray-700 text-gray-300 text-xs px-4 py-1.5 rounded-full font-mono">PHP</span>
+                        <span class="border border-gray-700 text-gray-300 text-xs px-4 py-1.5 rounded-full font-mono">MySQL</span>
+                        <span class="border border-gray-700 text-gray-300 text-xs px-4 py-1.5 rounded-full font-mono">HTML/CSS</span>
+                    </div>
+                    
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-white text-black px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-gray-200 transition">Live Demo</a>
+                        <a href="#" class="border border-gray-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:border-white transition flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+                            Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto mt-20 mb-8 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+        <p>&copy; 2026 Muhammad Shamsir. All rights reserved.</p>
+        <div class="flex space-x-4 mt-4 md:mt-0">
+            <a href="#" class="hover:text-white transition">LinkedIn</a>
+            <a href="#" class="hover:text-white transition">GitHub</a>
+        </div>
+    </footer>
+
+</body>
+</html>
